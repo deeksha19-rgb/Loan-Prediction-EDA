@@ -74,14 +74,18 @@ Missing values were handled using:
 The project includes:
 
 - Applicant Income Distribution
+  (results/applicant income.png)
 - Loan Amount Distribution
+  (results/loan amount.png)
 - Loan Status Distribution
+  (results/loan status.png)
 - Gender Distribution
 - Marital Status Distribution
 - Education Distribution
 - Property Area Distribution
 - Bivariate Analysis plots
 - Correlation Heatmap
+  (results/correlation heatmap.png)
 
 ## Correlation Analysis
 
