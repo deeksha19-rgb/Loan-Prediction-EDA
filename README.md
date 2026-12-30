@@ -70,22 +70,27 @@ Missing values were handled using:
 | Female applicants | 112 |
 
 ## Visualizations
+## Visualizations
 
-The project includes:
+The project includes the following visualizations:
 
-- Applicant Income Distribution
-  (results/applicant income.png)
-- Loan Amount Distribution
-  (results/loan amount.png)
-- Loan Status Distribution
-  (results/loan status.png)
-- Gender Distribution
-- Marital Status Distribution
-- Education Distribution
-- Property Area Distribution
-- Bivariate Analysis plots
-- Correlation Heatmap
-  (results/correlation heatmap.png)
+1. **Applicant Income Distribution** – `results/applicant income.png`
+2. **Loan Amount Distribution** – `results/loan amount.png`
+3. **Loan Status Distribution** – `results/loan status.png`
+4. **Gender Distribution**
+5. **Marital Status Distribution**
+6. **Education Distribution**
+7. **Correlation Heatmap** – `results/correlation heatmap.png`
+
+### Visualization Results
+
+![Applicant Income Distribution](results/applicant%20income.png)
+
+![Loan Amount Distribution](results/loan%20amount.png)
+
+![Loan Status Distribution](results/loan%20status.png)
+
+![Correlation Heatmap](results/correlation%20heatmap.png)
 
 ## Correlation Analysis
 
